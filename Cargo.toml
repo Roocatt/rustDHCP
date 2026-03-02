@@ -1,0 +1,9 @@
+[package]
+name = "rustDHCP"
+version = "0.1.0"
+edition = "2024"
+authors = [ "Roos Catling-Tate" ]
+license = "ISC"
+readme = "README.md"
+
+[dependencies]
